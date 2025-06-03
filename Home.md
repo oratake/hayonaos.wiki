@@ -10,4 +10,4 @@
 このQRコードを印刷して箱に貼ることで中身をすぐに把握することができます。
 
 ## 開発者向け
-- [[artisan_command|Artisan Command]]
+- [[Artisan Command|artisan_command]]
